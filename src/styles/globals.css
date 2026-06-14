@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+  background: #000000;
+  color: #ffffff;
+  letter-spacing: 0.005em;
+}
+
+::selection {
+  background: rgba(104, 130, 184, 0.3);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1A1A24;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.card-surface {
+  background: rgba(10, 10, 15, 0.8);
+  border: 1px solid transparent;
+  border-radius: 14px;
+}
+
+.panel-muted {
+  background: rgba(10, 10, 15, 0.5);
+  border: 1px solid transparent;
+  border-radius: 14px;
+}
+
+.pill {
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: rgba(10, 10, 15, 0.5);
+}
